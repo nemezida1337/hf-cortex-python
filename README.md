@@ -1,6 +1,16 @@
 
 # HF-CORTEX Python SDK
 
+> LEGACY ROZATTI PLATFORM NOTICE - 2026-05-09
+>
+> This repository is not the source of truth for Rozatti platform runtime,
+> deployments, Bitrix Core automation, Reserve Hub transport, or Select/OEM
+> integration work. Rozatti platform development now lives in
+> `nemezida1337/rozatti-platform`.
+>
+> Keep package-level SDK work separate from platform runtime changes. Any
+> Rozatti production change must be made through `rozatti-platform`.
+
 **HF-CORTEX** — HyperFractal protocol and orchestration core for agents and LLM-driven business flows.
 
 This repository contains the **Python implementation** of the HF-CORTEX core, fully compatible with the Node.js version (npm package `hf-cortex`).  
